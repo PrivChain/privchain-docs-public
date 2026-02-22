@@ -73,7 +73,7 @@ export default defineConfig({
       provider: 'local'
     },
     editLink: {
-      pattern: 'https://github.com/PrivChain/privchain-docs/edit/main/docs/:path',
+      pattern: 'https://github.com/PrivChain/privchain-docs-public/edit/main/docs/:path',
       text: 'Edit this page on GitHub'
     }
   }
